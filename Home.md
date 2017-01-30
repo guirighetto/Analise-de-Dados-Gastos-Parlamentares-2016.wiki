@@ -30,4 +30,5 @@ Os próximos gráficos apresentam a média de gastos anual e mensal de cada part
 
 [[https://github.com/guirighetto/Analise-de-Dados-Gastos-Parlamentares-2016/blob/master/MediaGastosMensal.png|alt=MediaGastosMes]]
 
+Em breve haverá mais análises. Por exemplo quantidade de parlamentares de cada região dentro de cada partido. 
 
