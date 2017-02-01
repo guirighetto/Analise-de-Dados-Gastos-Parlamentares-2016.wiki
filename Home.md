@@ -34,5 +34,9 @@ Na próxima visualização é apresentado o total de gastos de cada partido agru
 
 [[https://github.com/guirighetto/Analise-de-Dados-Gastos-Parlamentares-2016/blob/master/GastosAnual_Espectro.png|alt=TotalGastosEspec]]
 
+O próximo gráfico apresenta os dez parlamentares que mais gastaram durante o ano de 2016.
+
+[[https://github.com/guirighetto/Analise-de-Dados-Gastos-Parlamentares-2016/blob/master/TOP10_Gastos_PorParlamentar_Anual.png|alt=TOP10GastosParlamentares]] 
+
 Em breve haverá mais análises. Por exemplo quantidade de parlamentares de cada região dentro de cada partido. 
 
